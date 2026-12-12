@@ -30,7 +30,7 @@ __tests__/        # services / utils のテスト
 
 ## 開発
 
-- `npm test` → Jest (`__tests__/` 配下: `services/feedback.test.ts`, `utils/feedbackWidgetMode.test.ts`, `utils/tapSwitchGesture.test.ts`)
+- `npm test` → Jest (`__tests__/` 配下: `services/feedback.test.ts`, `services/feedbackAuth.test.ts`, `utils/feedbackWidgetMode.test.ts`, `utils/tapSwitchGesture.test.ts`)
 - `npm run typecheck` → tsc --noEmit
 - `npm run lint` → ESLint (`eslint.config.js`)
 
