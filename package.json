@@ -60,5 +60,9 @@
       "/node_modules/"
     ]
   },
-  "private": false
+  "private": false,
+  "overrides": {
+    "parse5": "8.1.1",
+    "plist": "5.0.1"
+  }
 }
